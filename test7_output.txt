@@ -1,0 +1,13 @@
+Welcome to the Pizza Order Cost Calculator!
+-------------------------------------------
+What size pizza do you want?
+(small/large): How many toppings do you want?
+Enter number: How far is the delivery?
+Enter miles: 
+Order Summary:
+Pizza Size: Small
+Base Cost: $8
+Toppings (0): $0
+Delivery (10.0 miles): $7.0
+-------------------------------------------
+TOTAL COST: $15.0

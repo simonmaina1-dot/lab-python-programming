@@ -1,0 +1,24 @@
+PIZZA ORDER COST CALCULATOR - TEST SUMMARY
+============================================
+
+Test Files Created:
+- test1.txt - Small pizza, 0 toppings, 0 miles
+- test2.txt - Large pizza, 3 toppings, 0 miles
+- test3.txt - Large pizza, 10 toppings, 15 miles
+- test4.txt - Small pizza, 5 toppings, 5 miles (boundary case)
+- test5.txt - Invalid size (medium), 2 toppings, 3 miles
+- test6.txt - Negative toppings and distance
+- test7.txt - Small pizza, 0 toppings, 10 miles
+
+Expected Results:
+| Test | Total Cost | Status |
+|------|------------|--------|
+| Test 1 | $10 | PASS |
+| Test 2 | $17 | PASS |
+| Test 3 | $34 | PASS |
+| Test 4 | $15 | PASS |
+| Test 5 | $12 | PASS |
+| Test 6 | $14 | PASS |
+| Test 7 | $15 | PASS |
+
+All tests completed successfully!
